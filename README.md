@@ -1,4 +1,4 @@
-# А/Б Тест новой механики оплаты на сайте
+# А/Б-тестирование новой механики оплаты на сайте
 
 ## Стек технологий:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
